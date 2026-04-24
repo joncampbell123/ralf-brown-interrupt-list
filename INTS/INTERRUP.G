@@ -6397,6 +6397,25 @@ Offset	Size	Description	(Table 01627)
  17h 18 BYTEs	actual NUL device driver header (not a pointer!)
 		NUL is always the first device on DOS's linked list of device
 		  drivers. (see #01646)
+ 29h    BYTE    day [*VERIFY OFFSET]
+ 2Ah    BYTE    month [*VERIFY OFFSET]
+ 2Bh    WORD    year [*VERIFY OFFSET]
+ 2Dh    WORD    day count [*VERIFY OFFSET]
+ 2Fh    BYTE    weekday [*VERIFY OFFSET]
+ 30h    BYTE    0 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 31h    BYTE    0 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 32h    WORD    0 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 34h    WORD    -1 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 36h    BYTE    0 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 37h    BYTE    current drive [*VERIFY OFFSET]
+ 38h    WORD    LASTENT [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 3Ah    BYTE    InDOS flag [*VERIFY OFFSET]
+ 3Bh    BYTE    Error mode (INT 24h processing) [*VERIFY OFFSET]
+ 3Ch    BYTE    Write protect error flag [*VERIFY OFFSET]
+ 3Dh    BYTE    CONSWAP [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 3Eh    BYTE    IDLEINT [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 3Fh    BYTE    CTRL-C flag [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 40h    DWORD   Last buffer, recent pointer [*VERIFY OFFSET]
 ---DOS 3.0---
  10h	BYTE	number of block devices
  11h	WORD	maximum bytes/block of any block device
