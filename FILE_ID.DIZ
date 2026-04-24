@@ -1,6 +1,9 @@
-RB-PCI v1.19
-This archive contains Ralf Brown's
-PCICFG, a program to tell you more
-than you ever cared to know about
-the PCI-bus devices in your
-computer.
+Hamarsoft (R) 86BUGS list 04
+By Harald Feldmann.
+Most complete collection of
+BUGS in the x86 and x87 family
+of CPUs. Contains testing software
+and Pentium optimizer.
+If you're a programmer, you
+NEED this. Also distributed with
+Ralf Brown's Interrupt List.
