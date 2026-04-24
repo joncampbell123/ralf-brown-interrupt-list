@@ -6408,13 +6408,13 @@ Offset	Size	Description	(Table 01627)
  34h    WORD    -1 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
  36h    BYTE    0 [*VERIFY OFFSET] [*DETERMINE FUNCTION]
  37h    BYTE    current drive [*VERIFY OFFSET]
- 38h    WORD    LASTENT [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 38h    WORD    LASTENT, last valid directory entry or -1, used when scanning/modifying directories [*VERIFY OFFSET]
  3Ah    BYTE    InDOS flag [*VERIFY OFFSET]
  3Bh    BYTE    Error mode (INT 24h processing) [*VERIFY OFFSET]
  3Ch    BYTE    Write protect error flag [*VERIFY OFFSET]
- 3Dh    BYTE    CONSWAP [*VERIFY OFFSET] [*DETERMINE FUNCTION]
- 3Eh    BYTE    IDLEINT [*VERIFY OFFSET] [*DETERMINE FUNCTION]
- 3Fh    BYTE    CTRL-C flag [*VERIFY OFFSET] [*DETERMINE FUNCTION]
+ 3Dh    BYTE    CONSWAP, appears to be set by disk I/O, clear otherwise [*VERIFY OFFSET]
+ 3Eh    BYTE    IDLEINT, set by default, appears to be cleared by disk I/O or CTRL-C handling [*VERIFY OFFSET]
+ 3Fh    BYTE    CTRL-C flag, disabled if zero, enabled if nonzero [*VERIFY OFFSET]
  40h    DWORD   Last buffer, recent pointer [*VERIFY OFFSET]
 ---DOS 3.0---
  10h	BYTE	number of block devices

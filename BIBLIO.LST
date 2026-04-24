@@ -1,5 +1,6 @@
-Bibliography			Release 61		Last change 16jul00
+Bibliography			Release 61		Last change 24apr26
 Copyright (c) 1989-1999,2000 Ralf Brown
+With additions (c) 2026 Jonathan Campbell
 --------!---BIBLIOGRAPHY---------------------
 Information on Tseng/Ahead/Paradise EGA video modes from a list posted by
 Dan Kegel 3/87.
@@ -1246,6 +1247,9 @@ http://www.cirrus.com/ftp/pubs/4280.pdf (to be added)
 
 Crystal CS4952 info from
 http://www.cirrus.com/ftp/pubs/4952.pdf (to be added)
+
+MS-DOS source code (v1.25, v2.0, v4.0)
+https://github.com/microsoft/MS-DOS
 --------!---FILELIST-------------------------
 Please redistribute all of the files comprising the interrupt list (listed at
 the beginning of the list and in INTERRUP.1ST) unmodified as a group, in a
